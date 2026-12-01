@@ -1,0 +1,11 @@
+{
+  "name": "vivendo-de-bordado-russo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Página de vendas — Vivendo de Bordado Russo (Punch Needle)",
+  "scripts": {
+    "build": "node build.mjs",
+    "build:rascunho": "node build.mjs --rascunho",
+    "imagens": "powershell -ExecutionPolicy Bypass -File tools/otimizar-imagens.ps1"
+  }
+}
