@@ -381,7 +381,7 @@ window.SITE = {
           "Entrega Imediata por E-mail"
         ],
         botao: "Quero o Plano Essencial",
-        checkoutUrl: "", // link exato do checkout deste plano
+        checkoutUrl: "https://pay.cakto.com.br/z9kjzod", // link exato do checkout deste plano
         materiaisProntos: true,
         destaque: false,
       },
@@ -401,7 +401,7 @@ window.SITE = {
           "comunidade whatsapp"
         ],
         botao: "Quero o plano Completa",
-        checkoutUrl: "",
+        checkoutUrl: "https://pay.cakto.com.br/pc7q2km",
         materiaisProntos: true,
         destaque: true,
         faixa: "Mais projetos e materiais complementares",
